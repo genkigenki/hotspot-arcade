@@ -1,4 +1,4 @@
-Pack: Sport
+Pack: ⚽ Sport
 
 Word: Fußball
 ---

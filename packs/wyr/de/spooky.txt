@@ -1,4 +1,4 @@
-Pack: Gruselig
+Pack: 👻 Gruselig
 
 A: Von einem Geist gejagt werden
 B: Von einem Zombie gejagt werden

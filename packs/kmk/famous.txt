@@ -1,4 +1,4 @@
-Pack: Famous People
+Pack: ⭐ Celebrities
 Name: Taylor Swift
 ---
 Name: Elon Musk

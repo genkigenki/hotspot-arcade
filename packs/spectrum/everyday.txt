@@ -1,4 +1,4 @@
-Pack: Everyday
+Pack: ☕ Everyday
 Left: Cold
 Right: Hot
 ---

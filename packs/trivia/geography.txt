@@ -1,4 +1,4 @@
-Pack: Around the World
+Pack: 🌍 Geography
 Q: What is the capital of Australia?
 A: Sydney
 B: Canberra

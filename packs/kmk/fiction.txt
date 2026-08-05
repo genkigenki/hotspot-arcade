@@ -1,4 +1,4 @@
-Pack: Fiction
+Pack: 📖 Fiction
 Name: Darth Vader
 ---
 Name: Sherlock Holmes

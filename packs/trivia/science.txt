@@ -1,4 +1,4 @@
-Pack: Science
+Pack: 🔬 Science
 Q: What gas do plants absorb from the air for photosynthesis?
 A: Oxygen
 B: Nitrogen

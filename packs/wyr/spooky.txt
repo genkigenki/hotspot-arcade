@@ -1,4 +1,4 @@
-Pack: Spooky
+Pack: 👻 Spooky
 
 A: Be chased by a ghost
 B: Be chased by a zombie

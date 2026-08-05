@@ -1,4 +1,4 @@
-Pack: Historical
+Pack: 🏛️ Historical
 Name: Cleopatra
 ---
 Name: Julius Caesar

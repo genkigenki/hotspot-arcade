@@ -1,4 +1,4 @@
-Pack: Superkräfte
+Pack: 🦸 Superkräfte
 
 A: Fliegen können
 B: Dich überallhin teleportieren

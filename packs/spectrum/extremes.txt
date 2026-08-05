@@ -1,4 +1,4 @@
-Pack: Extremes
+Pack: 📈 Extremes
 Left: Freezing
 Right: Boiling
 ---

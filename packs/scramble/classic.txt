@@ -1,4 +1,4 @@
-Pack: Classic
+Pack: ☕ Everyday
 
 Word: planet
 ---

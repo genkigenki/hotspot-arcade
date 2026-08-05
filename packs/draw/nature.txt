@@ -1,4 +1,4 @@
-Pack: Great Outdoors
+Pack: 🌲 Nature
 
 Word: mountain
 ---

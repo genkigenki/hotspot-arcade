@@ -1,4 +1,4 @@
-Pack: Wissenschaft
+Pack: 🔬 Wissenschaft
 Q: Welches Gas nehmen Pflanzen für die Photosynthese aus der Luft auf?
 A: Sauerstoff
 B: Stickstoff

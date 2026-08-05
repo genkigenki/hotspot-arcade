@@ -1,4 +1,4 @@
-Pack: Mix of All
+Pack: 🎲 Mixed
 Name: Cleopatra
 ---
 Name: Darth Vader

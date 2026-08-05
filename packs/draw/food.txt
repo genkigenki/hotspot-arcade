@@ -1,4 +1,4 @@
-Pack: Yum
+Pack: 🍕 Food
 
 Word: pizza
 ---

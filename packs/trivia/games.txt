@@ -1,4 +1,4 @@
-Pack: Player One
+Pack: 🎮 Video Games
 Q: What color is Sonic the Hedgehog?
 A: Red
 B: Green

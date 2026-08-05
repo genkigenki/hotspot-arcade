@@ -1,4 +1,4 @@
-Pack: Allgemeinwissen
+Pack: 🧠 Allgemeinwissen
 Q: Was ist die Hauptstadt von Frankreich?
 A: Paris
 B: London

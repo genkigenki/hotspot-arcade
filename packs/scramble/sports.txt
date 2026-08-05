@@ -1,4 +1,4 @@
-Pack: Game On
+Pack: ⚽ Sport
 
 Word: soccer
 ---

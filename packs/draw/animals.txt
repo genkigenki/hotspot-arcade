@@ -1,4 +1,4 @@
-Pack: Critters
+Pack: 🐾 Animals
 
 Word: elephant
 ---

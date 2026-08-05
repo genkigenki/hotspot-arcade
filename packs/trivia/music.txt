@@ -1,4 +1,4 @@
-Pack: Sound Check
+Pack: 🎵 Music
 Q: Which band released "Bohemian Rhapsody"?
 A: The Beatles
 B: Queen

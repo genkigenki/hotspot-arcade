@@ -1,4 +1,4 @@
-Pack: Meinungen
+Pack: 💬 Meinungen
 Left: Überbewertet
 Right: Unterbewertet
 ---

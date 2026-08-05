@@ -1,4 +1,4 @@
-Pack: Opinions
+Pack: 💬 Opinions
 Left: Overrated
 Right: Underrated
 ---

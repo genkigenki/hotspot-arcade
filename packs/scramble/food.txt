@@ -1,4 +1,4 @@
-Pack: Snack Attack
+Pack: 🍕 Food
 
 Word: pizza
 ---

@@ -1,4 +1,4 @@
-Pack: Superpowers
+Pack: 🦸 Superpowers
 
 A: Be able to fly
 B: Teleport anywhere

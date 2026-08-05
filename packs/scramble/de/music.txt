@@ -1,4 +1,4 @@
-Pack: Musik
+Pack: 🎵 Musik
 
 Word: Gitarre
 ---

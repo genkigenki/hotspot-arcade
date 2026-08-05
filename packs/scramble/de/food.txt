@@ -1,4 +1,4 @@
-Pack: Essen
+Pack: 🍕 Essen
 
 Word: Pizza
 ---

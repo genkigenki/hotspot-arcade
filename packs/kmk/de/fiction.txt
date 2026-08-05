@@ -1,4 +1,4 @@
-Pack: Fiktive Figuren
+Pack: 📖 Fiktive Figuren
 Name: Darth Vader
 ---
 Name: Sherlock Holmes

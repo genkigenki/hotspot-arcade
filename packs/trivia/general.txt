@@ -1,4 +1,4 @@
-Pack: General Knowledge
+Pack: 🧠 General Knowledge
 Q: What is the capital of France?
 A: Paris
 B: London

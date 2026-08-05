@@ -1,4 +1,4 @@
-Pack: Everyday
+Pack: ☕ Everyday
 
 A: Be able to fly
 B: Be invisible
