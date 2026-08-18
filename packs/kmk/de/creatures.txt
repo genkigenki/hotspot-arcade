@@ -62,3 +62,139 @@ Name: Seeschlange
 Name: Eiskönig/Eiskönigin
 ---
 Name: Schneetroll/-in
+---
+Name: Basilisk
+---
+Name: Chimäre
+---
+Name: Hydra
+---
+Name: Zerberus
+---
+Name: Medusa
+---
+Name: Sirene
+---
+Name: Harpyie
+---
+Name: Banshee
+---
+Name: Leprechaun
+---
+Name: Wichtel/Wichtelin
+---
+Name: Oger/Ogerin
+---
+Name: Ork/Orkin
+---
+Name: Hobbit
+---
+Name: Dryade
+---
+Name: Nymphe
+---
+Name: Satyr
+---
+Name: Faun
+---
+Name: Amor
+---
+Name: Walküre
+---
+Name: Golem
+---
+Name: Gargoyle
+---
+Name: Skelett
+---
+Name: Mumie
+---
+Name: Ghul
+---
+Name: Gestaltwandler/-in
+---
+Name: Doppelgänger/-in
+---
+Name: Poltergeist
+---
+Name: Irrlicht
+---
+Name: Kelpie
+---
+Name: Selkie
+---
+Name: Wassermann/-frau
+---
+Name: Donnervogel
+---
+Name: Wyvern
+---
+Name: Salamander
+---
+Name: Feuervogel
+---
+Name: Kitsune
+---
+Name: Tanuki
+---
+Name: Oni
+---
+Name: Kappa
+---
+Name: Tengu
+---
+Name: Chupacabra
+---
+Name: Bigfoot
+---
+Name: Mottenmann
+---
+Name: Wolpertinger
+---
+Name: Kirin
+---
+Name: Mantikor
+---
+Name: Bunyip
+---
+Name: Titan/Titanin
+---
+Name: Leviathan
+---
+Name: Behemoth
+---
+Name: Wendigo
+---
+Name: Baba Jaga
+---
+Name: Rumpelstilzchen
+---
+Name: Krampus
+---
+Name: Zahnfee
+---
+Name: Sandmann
+---
+Name: Butzemann
+---
+Name: Nixe/Nix
+---
+Name: Frostriese/-riesin
+---
+Name: Steintroll/-in
+---
+Name: Sumpfhexe/-hexer
+---
+Name: Wolkenriese/-riesin
+---
+Name: Mondhase/-häsin
+---
+Name: Sternenkind
+---
+Name: Schattenkatze/-kater
+---
+Name: Traumweber/-in
+---
+Name: Tintenwichtel/-in
+---
+Name: Glockengeist
